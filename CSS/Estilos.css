@@ -1,0 +1,220 @@
+/* 
+*************************************
+ESTILOS GENERALES 
+*************************************
+*/
+
+html{
+    box-sizing: inherit;
+    /* vamos a hacer un reset de la medida REM: 62.5% = 10px de 16px */
+    font-size: 62.5%;
+}
+
+*, 
+*::after,
+*::before{
+    box-sizing: inherit;
+}
+
+body{
+    font-family: 'Lato' sans-serif;
+    font-size: 1.6rem;
+    line-height: 2;
+}
+
+.contenedor{
+    width: 95%;
+    max-width: 120rem;
+    margin: 0 auto;
+}
+
+h1{
+    font-size: 3.8rem;
+}
+
+h2{
+    font-size: 3.4rem;
+}
+
+h3{ 
+    font-size: 3rem;
+}
+
+h4,
+h5{
+    font-size: 2.6rem;
+}
+
+img{
+    max-width: 100%;
+}
+
+.clearfix{
+    clear: both;
+    float: none;
+}
+
+/* 
+*************************************
+UTILIDADES (BOOSTRAP)
+*************************************
+*/
+/* Generamos algunas utilidades (semajante a boostrap). Algunos frameworks tienen utilidades como fw (font weight) es para que cuando usa esa utilidad mucho solo se copie la class y entonces se evitan errores. */
+.seccion{
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.fw-300{
+    /* font-weight: 300 es similar a decir DELGADO. 900 es decir BOLDER*/
+    font-weight: 300;
+}
+
+.centrar-text{
+    text-align: center;
+}
+
+.d-blog{
+    /* el (! importan) esto significa que le pasa por encima a todo el mundo */
+    display: block !important;
+}
+
+.btn{
+    color: aliceblue;
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 1.8rem;
+    padding: 1rem 3rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    display: block;
+    text-align: center;
+    border: none;
+    flex: 0 0 100%;
+}
+
+.btn:hover{
+    cursor: pointer;
+}
+
+.botones-1{
+    background-color: #e08709;
+}
+
+.botones-2{
+    background-color: #71b100;
+}
+
+.contenido-centrado{
+    max-width: 80rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+}
+
+
+/* 
+*************************************
+ESTILOS DE LA PÁGINA 
+*************************************
+*/
+
+/* ESTILOS DEL HEADER */
+
+.site-header.inicio{
+    background-image: url(../Multimedia/Imagenes/header.jpg);
+    background-position: center center;
+    background-size: cover;
+    /* vamos a usar la medida de VH, lo que hace es adaptar el alto al tamaño del aparato donde se está viendo. */
+    height: 100vh;
+    min-height: 60rem;
+}
+
+.contenido-header{
+    height: 100%;
+    flex: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.contenido-header h1{
+    color: aliceblue;
+    padding-bottom: 2rem;
+    max-width: 60rem;
+    line-height: 2;
+}
+
+.barra{
+    padding-top: 3rem;
+    display: grid;
+    grid-template-columns: 3, 1fr;
+    column-gap: 2rem;
+}
+
+.navegacion a{
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 2.2rem;
+    display: block;
+}
+
+.mobile-menu img{
+    width: 5rem;
+}
+
+.navegacion{
+    display: none;
+}
+
+/* al darle clic al menú hamburguesa */
+.navegacion:target{
+    display: block;
+}
+
+/*establecer que los iconos tenga un espacio de 100 x 100 pixeles, manteniendo sus propiedades */
+.icono img {
+    height: 100px;
+    width: 100px;
+    object-fit: contain;
+}
+
+
+
+/* 
+*************************************
+MEDIA QUERY
+*************************************
+*/
+@media (min-width: 760px){
+    .btn{
+        display: inline-block;
+        flex: 0 0 auto;
+    }
+    .contenido-header{
+        text-align: left;
+    }
+    .barra{
+        /* display: flex;
+        justify-content: space-between;
+        align-items: center; */
+        display: grid;
+        grid-template-columns: 2, 1fr;
+        column-gap: 2rem;
+    }
+    .mobile-menu img{
+        display: none;
+    }
+    .navegacion{
+        display: block;
+    }
+}
+
+
+
+/* 
+*************************************
+KEYFRAMES
+*************************************
+*/
